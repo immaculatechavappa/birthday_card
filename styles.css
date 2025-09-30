@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background: linear-gradient(135deg, #006633 0%, #ffffff 50%, #006633 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #006633, #009944);
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header::before {
+  content: "🎂";
+  position: absolute;
+  font-size: 100px;
+  opacity: 0.1;
+  top: -20px;
+  right: -20px;
+}
+
+.card-header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.card-header p {
+  font-size: 1.2em;
+  font-style: italic;
+  opacity: 0.95;
+}
+
+.flag-decoration {
+  height: 8px;
+  background: linear-gradient(
+    to right,
+    #006633 33%,
+    #ffffff 33%,
+    #ffffff 66%,
+    #006633 66%
+  );
+}
+
+.card-body {
+  padding: 40px 35px;
+  background: #fafafa;
+}
+
+.poem-title {
+  text-align: center;
+  color: #006633;
+  font-size: 1.5em;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.poem {
+  line-height: 1.8;
+  color: #333;
+  font-size: 1.05em;
+  text-align: left;
+}
+
+.stanza {
+  margin-bottom: 20px;
+}
+
+.card-footer {
+  background: linear-gradient(135deg, #009944, #006633);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 1.3em;
+  font-style: italic;
+}
+
+.stars {
+  text-align: center;
+  font-size: 1.5em;
+  margin: 15px 0;
+  color: #ffd700;
+}
+
+@media (max-width: 600px) {
+  .card-header h1 {
+    font-size: 2em;
+  }
+
+  .card-body {
+    padding: 30px 25px;
+  }
+
+  .poem {
+    font-size: 1em;
+  }
+}
